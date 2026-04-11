@@ -16,8 +16,7 @@
 
 I'm an **AI Automation Engineer** passionate about building systems that actually *work* — scalable, production-ready, and solving real problems. I specialize in **RAG pipelines**, **multi-agent architectures**, and **end-to-end automation workflows** that cut hours of manual work down to minutes.
 
-Currently interning at **Fortiv Solutions**, where I've shipped automation across fintech, sales, and real estate. Recognized as **Employee of the Month (Jan 2026)** 🏆 for tackling complex technical challenges.
-
+Currently interning at **Fortiv Solutions**, where I've shipped automation across fintech, sales, and real estate. 
 > *"I don't just automate tasks — I architect systems that think."*
 
 ---
